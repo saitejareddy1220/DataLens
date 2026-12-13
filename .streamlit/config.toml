@@ -1,0 +1,28 @@
+[server]
+address = "127.0.0.1"
+headless = true
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
+
+[client]
+disableDataExport = true
+showErrorLinks = false
+
+[theme]
+base = "light"
+primaryColor = "#008A87"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF2F6"
+textColor = "#0F172A"
+font = "sans serif"
+borderColor = "#CBD5E1"
+baseRadius = "8px"
+headingFontSizes = ["2.25rem", "1.5rem", "1.5rem"]
+paddingTop = "1rem"
+paddingBottom = "1rem"
+
+[theme.sidebar]
+backgroundColor = "#EDF2F6"
+secondaryBackgroundColor = "#FFFFFF"
